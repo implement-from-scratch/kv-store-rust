@@ -1,5 +1,5 @@
 {
-  "name": "implement-from-scratch (C)",
+  "name": "implement-from-scratch (Rust)",
   "build": {
     "dockerfile": "../Dockerfile"
   },

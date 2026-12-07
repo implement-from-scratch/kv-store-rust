@@ -1,0 +1,13 @@
+[package]
+name = "kv-store-rust"
+version = "0.1.0"
+edition = "2021"
+description = "The kv-store-c key-value server ported to Rust: RESP, a hash table, and an append-only file, with no crates"
+license = "MIT"
+publish = false
+
+[[bin]]
+name = "kv_server"
+path = "src/main.rs"
+
+[dependencies]
